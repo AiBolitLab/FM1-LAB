@@ -1,0 +1,107 @@
+[
+  {
+    "name": "baseline",
+    "chip": "p25q80",
+    "oct_plus2": [
+      2,
+      3,
+      3
+    ],
+    "gates": [
+      1,
+      1,
+      1
+    ],
+    "bank_magic": [
+      "ffffffff",
+      "a7040501",
+      "a7040501"
+    ],
+    "bank_ram_cold_equal": true,
+    "settings_ram_cold_equal": true,
+    "changed_sectors": [
+      "0x98000",
+      "0xfc000"
+    ],
+    "writes_within_allowed": true,
+    "cold_flash_equal": true
+  },
+  {
+    "name": "baseline",
+    "chip": "uc25hq80",
+    "oct_plus2": [
+      2,
+      3,
+      2
+    ],
+    "gates": [
+      0,
+      0,
+      0
+    ],
+    "bank_magic": [
+      "00000000",
+      "a7040501",
+      "00000000"
+    ],
+    "bank_ram_cold_equal": false,
+    "settings_ram_cold_equal": false,
+    "changed_sectors": [],
+    "writes_within_allowed": true,
+    "cold_flash_equal": true
+  },
+  {
+    "name": "adapted",
+    "chip": "p25q80",
+    "oct_plus2": [
+      2,
+      3,
+      3
+    ],
+    "gates": [
+      1,
+      1,
+      1
+    ],
+    "bank_magic": [
+      "ffffffff",
+      "a7040501",
+      "a7040501"
+    ],
+    "bank_ram_cold_equal": true,
+    "settings_ram_cold_equal": true,
+    "changed_sectors": [
+      "0x98000",
+      "0xfc000"
+    ],
+    "writes_within_allowed": true,
+    "cold_flash_equal": true
+  },
+  {
+    "name": "adapted",
+    "chip": "uc25hq80",
+    "oct_plus2": [
+      2,
+      3,
+      3
+    ],
+    "gates": [
+      1,
+      1,
+      1
+    ],
+    "bank_magic": [
+      "ffffffff",
+      "a7040501",
+      "a7040501"
+    ],
+    "bank_ram_cold_equal": true,
+    "settings_ram_cold_equal": true,
+    "changed_sectors": [
+      "0x98000",
+      "0xfc000"
+    ],
+    "writes_within_allowed": true,
+    "cold_flash_equal": true
+  }
+]

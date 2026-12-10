@@ -1,0 +1,53 @@
+[
+  {
+    "variant": "baseline",
+    "chip": "p25q80",
+    "unmodified_loader_in_ram": true,
+    "requests": [
+      "0x0",
+      "0x200",
+      "0x4400",
+      "0x400"
+    ],
+    "passed_id_gate": true,
+    "flash_unchanged": true
+  },
+  {
+    "variant": "baseline",
+    "chip": "uc25hq80",
+    "unmodified_loader_in_ram": true,
+    "requests": [
+      "0x0",
+      "0x200",
+      "0x4400"
+    ],
+    "passed_id_gate": false,
+    "flash_unchanged": true
+  },
+  {
+    "variant": "adapted",
+    "chip": "p25q80",
+    "unmodified_loader_in_ram": true,
+    "requests": [
+      "0x0",
+      "0x200",
+      "0x4400",
+      "0x400"
+    ],
+    "passed_id_gate": true,
+    "flash_unchanged": true
+  },
+  {
+    "variant": "adapted",
+    "chip": "uc25hq80",
+    "unmodified_loader_in_ram": true,
+    "requests": [
+      "0x0",
+      "0x200",
+      "0x4400",
+      "0x400"
+    ],
+    "passed_id_gate": true,
+    "flash_unchanged": true
+  }
+]

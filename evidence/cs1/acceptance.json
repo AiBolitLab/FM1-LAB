@@ -1,0 +1,47 @@
+{
+  "baseline_byte_identical": true,
+  "files": {
+    "baseline": {
+      "path": "output\\cs1-stage4\\release\\cs1-0.3.4-baseline.fwsc",
+      "bytes": 610113,
+      "sha256": "25179bef57f6136a36071647bbca6d6b82f718042d8ca6ccb5b13d1c9051110c"
+    },
+    "adapted": {
+      "path": "output\\cs1-stage4\\release\\cs1-0.3.4-dual-nor.fwsc",
+      "bytes": 610138,
+      "sha256": "82d506e454a4968c98d544a6c7f057dc68dd9347e3d10c19305ea3efee51bd45"
+    }
+  },
+  "source_changed": [
+    "firmware/hal/fm1_flash.h",
+    "firmware/loader/loader.c",
+    "firmware/src/platform.c",
+    "firmware/src/recovery.c"
+  ],
+  "tests": "output\\cs1-stage4\\tests",
+  "persistence_cases": 4,
+  "admission_cases": 8,
+  "staging_cases": 8,
+  "loader_gate_cases": 4,
+  "policy_probe": [
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "original_repo_status": "",
+  "runner": {
+    "fm1-emu.exe": "3bdca0d182c3feaf254563b582cfe374292862acd828ec6bf752b6817cb25765",
+    "fm1-live.exe": "4fbc833031a71e1603c97a25c1b212d53767d909f656d45133f893b58a951e5e"
+  },
+  "limits": [
+    "No physical I/O",
+    "Staging is not installation",
+    "RAM loader directly bootstrapped; ROM/SPL transition and full rewrite not tested",
+    "Unknown-ID test executes shared policy only; CLI exposes only two flash parts"
+  ]
+}

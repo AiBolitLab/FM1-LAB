@@ -1,0 +1,104 @@
+[
+  {
+    "name": "baseline",
+    "chip": "p25q80",
+    "mode": "normal",
+    "flash_ok": 1,
+    "recovery_active": 0,
+    "requests": [
+      {
+        "request_addr": 0,
+        "request_len": 512
+      }
+    ],
+    "changed_sectors": []
+  },
+  {
+    "name": "baseline",
+    "chip": "p25q80",
+    "mode": "recovery",
+    "flash_ok": 1,
+    "recovery_active": 1,
+    "requests": [
+      {
+        "request_addr": 0,
+        "request_len": 512
+      }
+    ],
+    "changed_sectors": []
+  },
+  {
+    "name": "baseline",
+    "chip": "uc25hq80",
+    "mode": "normal",
+    "flash_ok": 0,
+    "recovery_active": 0,
+    "requests": [],
+    "changed_sectors": []
+  },
+  {
+    "name": "baseline",
+    "chip": "uc25hq80",
+    "mode": "recovery",
+    "flash_ok": 0,
+    "recovery_active": 1,
+    "requests": [],
+    "changed_sectors": []
+  },
+  {
+    "name": "adapted",
+    "chip": "p25q80",
+    "mode": "normal",
+    "flash_ok": 1,
+    "recovery_active": 0,
+    "requests": [
+      {
+        "request_addr": 0,
+        "request_len": 512
+      }
+    ],
+    "changed_sectors": []
+  },
+  {
+    "name": "adapted",
+    "chip": "p25q80",
+    "mode": "recovery",
+    "flash_ok": 1,
+    "recovery_active": 1,
+    "requests": [
+      {
+        "request_addr": 0,
+        "request_len": 512
+      }
+    ],
+    "changed_sectors": []
+  },
+  {
+    "name": "adapted",
+    "chip": "uc25hq80",
+    "mode": "normal",
+    "flash_ok": 1,
+    "recovery_active": 0,
+    "requests": [
+      {
+        "request_addr": 0,
+        "request_len": 512
+      }
+    ],
+    "changed_sectors": []
+  },
+  {
+    "name": "adapted",
+    "chip": "uc25hq80",
+    "mode": "recovery",
+    "flash_ok": 1,
+    "recovery_active": 1,
+    "requests": [
+      {
+        "request_addr": 0,
+        "request_len": 512
+      }
+    ],
+    "changed_sectors": []
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "awesome-fm-1": {
+    "commit": "671ce255c3a2ed75e0c5e2cf9b5d36ab02fc772f",
+    "url": "https://github.com/cicloid/awesome-fm-1.git"
+  },
+  "BEETLE": {
+    "commit": "63e2cfd064c7e76c2604b06bbd720225767df765",
+    "url": "https://github.com/SikkenWorks/BEETLE.git"
+  },
+  "clipper-fm1": {
+    "commit": "7bc15a950a8b3fd51aec280514905448e4faaf1b",
+    "url": "https://github.com/isod89/clipper-fm1.git"
+  },
+  "CS-1": {
+    "commit": "5dce8fadd3aa86cf47a3290289ee1c10b7c102e4",
+    "url": "https://github.com/twochannels/CS-1.git"
+  },
+  "Fart-Machine-One": {
+    "commit": "5e49a216c18c6e0a7e5e42bef43843b40ad9ea5f",
+    "url": "https://github.com/adamcharleswilsonmusic-code/Fart-Machine-One.git"
+  },
+  "Felucca": {
+    "commit": "a099e112dafc1654127ad5c9e560257dd0d31159",
+    "url": "https://github.com/hugelton/Felucca.git"
+  },
+  "fm1-emu": {
+    "commit": "45f9f0e53e49978f5c2b392a6d9c861150b0fddb",
+    "url": "https://github.com/joakimeriksson/fm1-emu.git"
+  },
+  "fm1-firmware-patcher": {
+    "commit": "2ca1fafe2a269c60e2f8fee01a6a8be14c663d07",
+    "url": "https://github.com/czietz/fm1-firmware-patcher.git"
+  },
+  "fm1_open": {
+    "commit": "4c7496daac04a95ff10d1afdcc8f9ead2dbabc41",
+    "url": "https://github.com/m-vave/fm1_open.git"
+  },
+  "Golana": {
+    "commit": "dbae4640fd28e650fe2a90b81db9ef4b2098ed6a",
+    "url": "https://github.com/Gadlele/Golana.git"
+  },
+  "m-bootloader": {
+    "commit": "f71b87f2ff37ac857344f54b6c887e8ac5827985",
+    "url": "https://github.com/jvitkauskas/m-bootloader.git"
+  },
+  "m-flasher": {
+    "commit": "500cb94c390ab5b25d9b34151f4c15ae8d3dc5a0",
+    "url": "https://github.com/jvitkauskas/m-flasher.git"
+  },
+  "maku": {
+    "commit": "fa6d95aa4c28941d06c724385ed8bb96a880e8c9",
+    "url": "https://github.com/okumurari2/maku.git"
+  },
+  "melodee": {
+    "commit": "73b54d4946c945a17b28bd99462dbaa07afecca2",
+    "url": "https://github.com/keremimo/melodee.git"
+  },
+  "Mini-Tone": {
+    "commit": "6803c6c29e3402fcc0c4af7c2050df987d9b66b5",
+    "url": "https://github.com/eldontyrellcorp/Mini-Tone.git"
+  },
+  "MODFM1": {
+    "commit": "9b6fe64d11b457f4946deb99d13274313fcc3221",
+    "url": "https://github.com/JoshCowley/MODFM1.git"
+  },
+  "MvaveFM1Unbricker": {
+    "commit": "331f848c96842bd7e3d4ab4bcdc05604fe64f9a2",
+    "url": "https://github.com/Quixotic7/MvaveFM1Unbricker.git"
+  },
+  "orbit": {
+    "commit": "1dbb77d61236d77ef363af1f4c8620e0c2996480",
+    "url": "https://github.com/dspaudio/orbit.git"
+  },
+  "zen-1": {
+    "commit": "ec9295233ea64ddac224b58b4d07216706c1b8ee",
+    "url": "https://github.com/aceyprime/zen-1.git"
+  }
+}

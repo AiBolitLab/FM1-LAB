@@ -1,0 +1,106 @@
+[
+  {
+    "name": "baseline",
+    "chip": "p25q80",
+    "mode": "normal",
+    "payload_exact": true,
+    "record_crc_ok": true,
+    "changed_sectors": [
+      "0xe0000",
+      "0xe1000",
+      "0xe4000"
+    ],
+    "writes_within_staging": true,
+    "requests": 19
+  },
+  {
+    "name": "baseline",
+    "chip": "p25q80",
+    "mode": "recovery",
+    "payload_exact": true,
+    "record_crc_ok": true,
+    "changed_sectors": [
+      "0xe0000",
+      "0xe1000",
+      "0xe4000"
+    ],
+    "writes_within_staging": true,
+    "requests": 19
+  },
+  {
+    "name": "baseline",
+    "chip": "uc25hq80",
+    "mode": "normal",
+    "payload_exact": false,
+    "record_crc_ok": false,
+    "changed_sectors": [],
+    "writes_within_staging": true,
+    "requests": 0
+  },
+  {
+    "name": "baseline",
+    "chip": "uc25hq80",
+    "mode": "recovery",
+    "payload_exact": false,
+    "record_crc_ok": false,
+    "changed_sectors": [],
+    "writes_within_staging": true,
+    "requests": 0
+  },
+  {
+    "name": "adapted",
+    "chip": "p25q80",
+    "mode": "normal",
+    "payload_exact": true,
+    "record_crc_ok": true,
+    "changed_sectors": [
+      "0xe0000",
+      "0xe1000",
+      "0xe4000"
+    ],
+    "writes_within_staging": true,
+    "requests": 19
+  },
+  {
+    "name": "adapted",
+    "chip": "p25q80",
+    "mode": "recovery",
+    "payload_exact": true,
+    "record_crc_ok": true,
+    "changed_sectors": [
+      "0xe0000",
+      "0xe1000",
+      "0xe4000"
+    ],
+    "writes_within_staging": true,
+    "requests": 19
+  },
+  {
+    "name": "adapted",
+    "chip": "uc25hq80",
+    "mode": "normal",
+    "payload_exact": true,
+    "record_crc_ok": true,
+    "changed_sectors": [
+      "0xe0000",
+      "0xe1000",
+      "0xe4000"
+    ],
+    "writes_within_staging": true,
+    "requests": 19
+  },
+  {
+    "name": "adapted",
+    "chip": "uc25hq80",
+    "mode": "recovery",
+    "payload_exact": true,
+    "record_crc_ok": true,
+    "changed_sectors": [
+      "0xe0000",
+      "0xe1000",
+      "0xe4000"
+    ],
+    "writes_within_staging": true,
+    "requests": 19
+  }
+]

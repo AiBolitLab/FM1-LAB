@@ -1,0 +1,520 @@
+{
+  "runner": {
+    "fm1-emu.exe": {
+      "sha256": "3bdca0d182c3feaf254563b582cfe374292862acd828ec6bf752b6817cb25765",
+      "version": "fm1-emu 0.5.1 (c7e47c4fc, 2026-11-14)"
+    },
+    "fm1-live.exe": {
+      "sha256": "4fbc833031a71e1603c97a25c1b212d53767d909f656d45133f893b58a951e5e",
+      "version": "fm1-live 0.5.1 (c7e47c4fc, 2026-11-14)"
+    }
+  },
+  "repositories": {
+    "awesome-fm-1": "671ce255c3a2ed75e0c5e2cf9b5d36ab02fc772f",
+    "BEETLE": "63e2cfd064c7e76c2604b06bbd720225767df765",
+    "clipper-fm1": "7bc15a950a8b3fd51aec280514905448e4faaf1b",
+    "Felucca": "a099e112dafc1654127ad5c9e560257dd0d31159",
+    "fm1-emu": "45f9f0e53e49978f5c2b392a6d9c861150b0fddb",
+    "fm1-firmware-patcher": "2ca1fafe2a269c60e2f8fee01a6a8be14c663d07",
+    "fm1_open": "4c7496daac04a95ff10d1afdcc8f9ead2dbabc41",
+    "m-bootloader": "f71b87f2ff37ac857344f54b6c887e8ac5827985",
+    "m-flasher": "500cb94c390ab5b25d9b34151f4c15ae8d3dc5a0",
+    "melodee": "73b54d4946c945a17b28bd99462dbaa07afecca2",
+    "MODFM1": "9b6fe64d11b457f4946deb99d13274313fcc3221",
+    "MvaveFM1Unbricker": "331f848c96842bd7e3d4ab4bcdc05604fe64f9a2"
+  },
+  "saved_flash_old_new_equal": {
+    "felucca170": false,
+    "felucca182": true,
+    "felucca184": true,
+    "stock15": true,
+    "stock16": true,
+    "baud102": true,
+    "mod165": false,
+    "mod166": true
+  },
+  "cases": [
+    {
+      "name": "felucca170",
+      "chip": "p25q80",
+      "palette_before_edit_reboot": [
+        0,
+        1,
+        1
+      ],
+      "boot": {
+        "input_sha256": "bff7c617cfb2c88e66b22aa691cb798dfa0d9cb12ff9a73deab51d404e82817c",
+        "returncode": 0,
+        "gate": 1,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "felucca170",
+      "chip": "uc25hq80",
+      "palette_before_edit_reboot": [
+        0,
+        1,
+        0
+      ],
+      "boot": {
+        "input_sha256": "bff7c617cfb2c88e66b22aa691cb798dfa0d9cb12ff9a73deab51d404e82817c",
+        "returncode": 0,
+        "gate": 0,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "felucca182",
+      "chip": "p25q80",
+      "palette_before_edit_reboot": [
+        0,
+        1,
+        1
+      ],
+      "boot": {
+        "input_sha256": "770ea7c756088d08ac59a193f1ae78126476c3c8251a86938c837ead5ab0048a",
+        "returncode": 0,
+        "gate": 1,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "felucca182",
+      "chip": "uc25hq80",
+      "palette_before_edit_reboot": [
+        0,
+        1,
+        1
+      ],
+      "boot": {
+        "input_sha256": "770ea7c756088d08ac59a193f1ae78126476c3c8251a86938c837ead5ab0048a",
+        "returncode": 0,
+        "gate": 1,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "felucca184",
+      "chip": "p25q80",
+      "palette_before_edit_reboot": [
+        0,
+        1,
+        1
+      ],
+      "boot": {
+        "input_sha256": "fdc33af18a8af69a5c4a490afe94e116a5b486608ebb0a17ecb6e539ee3c4ebe",
+        "returncode": 0,
+        "gate": 1,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "felucca184",
+      "chip": "uc25hq80",
+      "palette_before_edit_reboot": [
+        0,
+        1,
+        1
+      ],
+      "boot": {
+        "input_sha256": "fdc33af18a8af69a5c4a490afe94e116a5b486608ebb0a17ecb6e539ee3c4ebe",
+        "returncode": 0,
+        "gate": 1,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "stock15",
+      "chip": "p25q80",
+      "boot": {
+        "input_sha256": "db1642b2b6fa5c2cccb11ffd13878068bb28601678d3644049f99dc40e7edb8a",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 2,
+          "05": 103,
+          "35": 0,
+          "06": 103,
+          "20": 9,
+          "d8": 0,
+          "02": 94
+        }
+      }
+    },
+    {
+      "name": "stock15",
+      "chip": "uc25hq80",
+      "boot": {
+        "input_sha256": "db1642b2b6fa5c2cccb11ffd13878068bb28601678d3644049f99dc40e7edb8a",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 2,
+          "05": 103,
+          "35": 0,
+          "06": 103,
+          "20": 9,
+          "d8": 0,
+          "02": 94
+        }
+      }
+    },
+    {
+      "name": "stock16",
+      "chip": "p25q80",
+      "boot": {
+        "input_sha256": "d017fb65e70aca97ee29d944470c3515a74581df5c0576bf70de917c7b2b61d5",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 6,
+          "05": 245,
+          "35": 3,
+          "06": 239,
+          "20": 28,
+          "d8": 0,
+          "02": 211
+        }
+      }
+    },
+    {
+      "name": "stock16",
+      "chip": "uc25hq80",
+      "boot": {
+        "input_sha256": "d017fb65e70aca97ee29d944470c3515a74581df5c0576bf70de917c7b2b61d5",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 6,
+          "05": 242,
+          "35": 3,
+          "06": 239,
+          "20": 28,
+          "d8": 0,
+          "02": 211
+        }
+      }
+    },
+    {
+      "name": "baud102",
+      "chip": "p25q80",
+      "boot": {
+        "input_sha256": "7b169a69b30570581d0ebc7b44851e3e08898d2956ade155363bcf18fac5c348",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 2,
+          "05": 103,
+          "35": 0,
+          "06": 103,
+          "20": 9,
+          "d8": 0,
+          "02": 94
+        }
+      }
+    },
+    {
+      "name": "baud102",
+      "chip": "uc25hq80",
+      "boot": {
+        "input_sha256": "7b169a69b30570581d0ebc7b44851e3e08898d2956ade155363bcf18fac5c348",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 2,
+          "05": 103,
+          "35": 0,
+          "06": 103,
+          "20": 9,
+          "d8": 0,
+          "02": 94
+        }
+      }
+    },
+    {
+      "name": "mod166",
+      "chip": "p25q80",
+      "boot": {
+        "input_sha256": "64ff04873c0c2495fecda1f78e2232cc05317a2f458846eaddbead46a4f84bb7",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "mod166",
+      "chip": "uc25hq80",
+      "boot": {
+        "input_sha256": "64ff04873c0c2495fecda1f78e2232cc05317a2f458846eaddbead46a4f84bb7",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "mod165",
+      "chip": "p25q80",
+      "boot": {
+        "input_sha256": "726b1f99288dfdfc3eb164dadbcc511b19ab8cbd46f1a2cce0c1159cf479eac2",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "mod165",
+      "chip": "uc25hq80",
+      "boot": {
+        "input_sha256": "726b1f99288dfdfc3eb164dadbcc511b19ab8cbd46f1a2cce0c1159cf479eac2",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 1,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "beetle183",
+      "chip": "p25q80",
+      "boot": {
+        "input_sha256": "1c88c620b6d8763835597e085c3287b54dba9921d535efc764f4b4c5f3468538",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 0,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    },
+    {
+      "name": "beetle183",
+      "chip": "uc25hq80",
+      "boot": {
+        "input_sha256": "1c88c620b6d8763835597e085c3287b54dba9921d535efc764f4b4c5f3468538",
+        "returncode": 0,
+        "gate": null,
+        "flash_commands": {
+          "9f": 0,
+          "05": 0,
+          "35": 0,
+          "06": 0,
+          "20": 0,
+          "d8": 0,
+          "02": 0
+        }
+      }
+    }
+  ],
+  "staging": [
+    {
+      "name": "felucca170",
+      "chip": "p25q80",
+      "target": "felucca184",
+      "finish_check_sent": true,
+      "payload_matches": true,
+      "record_crc80_ok": true,
+      "outside_staging_unchanged": true,
+      "requests": 19,
+      "changed_sectors": [
+        "0xe0000",
+        "0xe1000",
+        "0xe4000"
+      ]
+    },
+    {
+      "name": "felucca170",
+      "chip": "uc25hq80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": true,
+      "requests": 0,
+      "changed_sectors": []
+    },
+    {
+      "name": "felucca182",
+      "chip": "p25q80",
+      "target": "felucca184",
+      "finish_check_sent": true,
+      "payload_matches": true,
+      "record_crc80_ok": true,
+      "outside_staging_unchanged": true,
+      "requests": 19,
+      "changed_sectors": [
+        "0xe0000",
+        "0xe1000",
+        "0xe4000"
+      ]
+    },
+    {
+      "name": "felucca182",
+      "chip": "uc25hq80",
+      "target": "felucca184",
+      "finish_check_sent": true,
+      "payload_matches": true,
+      "record_crc80_ok": true,
+      "outside_staging_unchanged": true,
+      "requests": 19,
+      "changed_sectors": [
+        "0xe0000",
+        "0xe1000",
+        "0xe4000"
+      ]
+    },
+    {
+      "name": "stock15",
+      "chip": "p25q80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": true,
+      "requests": 5,
+      "changed_sectors": []
+    },
+    {
+      "name": "stock15",
+      "chip": "uc25hq80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": true,
+      "requests": 5,
+      "changed_sectors": []
+    },
+    {
+      "name": "stock16",
+      "chip": "p25q80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": false,
+      "requests": 5,
+      "changed_sectors": [
+        "0xba000"
+      ]
+    },
+    {
+      "name": "stock16",
+      "chip": "uc25hq80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": false,
+      "requests": 5,
+      "changed_sectors": [
+        "0xba000"
+      ]
+    },
+    {
+      "name": "baud102",
+      "chip": "p25q80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": true,
+      "requests": 5,
+      "changed_sectors": []
+    },
+    {
+      "name": "baud102",
+      "chip": "uc25hq80",
+      "target": "felucca184",
+      "finish_check_sent": false,
+      "payload_matches": false,
+      "record_crc80_ok": false,
+      "outside_staging_unchanged": true,
+      "requests": 5,
+      "changed_sectors": []
+    }
+  ]
+}
