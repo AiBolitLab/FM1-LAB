@@ -1,0 +1,48 @@
+--- a/firmware/hal/fm1_flash.h
++++ b/firmware/hal/fm1_flash.h
+@@ -12,6 +12,12 @@
+ #pragma once
+ #include <stdint.h>
+ #include "fm1_xip.h"
++
++/* Known 1 MiB FM-1 parts; unknown IDs remain read-only. */
++static inline int fl_jedec_known(uint32_t id)
++{
++    return id == 0x856014u || id == 0xB36014u;
++}
+ 
+ #define RAMFN  __attribute__((section(".ram_text"), noinline, used))
+ #define RAMINL static inline __attribute__((always_inline))
+--- a/firmware/loader/loader.c
++++ b/firmware/loader/loader.c
+@@ -71,7 +71,7 @@
+ {
+     fm1_updata_parm_clear();                        /* CRC 0: the SPL ignores it on a warm reset */
+ }
+-static int ldr_flash_known(void) { return fl_jedec_ram() == 0x856014u; }   /* as the app (project.c) */
++static int ldr_flash_known(void) { return fl_jedec_known(fl_jedec_ram()); }   /* as the app (project.c) */
+ static void ldr_progress(uint32_t done, uint32_t total) { (void)done; (void)total; ldr_poll(); }
+ #include "ldr_core.c"
+ 
+--- a/firmware/src/platform.c
++++ b/firmware/src/platform.c
+@@ -433,7 +433,7 @@
+     fm1_boot.p3_rst = (uint8_t)p3;
+     if (boot_mode == BOOT_RECOVERY || recovery_key())
+         recovery_main();                        /* OCT- at power-on: the USB rescue */
+-    flash_ok = FL_FAR(fl_jedec_ram)() == 0x856014u;
++    flash_ok = fl_jedec_known(FL_FAR(fl_jedec_ram)());
+     ota_boot_cleanup();
+     lcd_init();
+     lcd_fill(0, 0, 240, 240, C_BLACK);
+--- a/firmware/src/recovery.c
++++ b/firmware/src/recovery.c
+@@ -56,7 +56,7 @@
+     recovery_last = recovery_usb_last = fm1_ticks();
+     recovery_fraction = fm1_ms = 0;
+     /* No persist_boot or OTA cleanup: no flash write just for entering rescue. */
+-    flash_ok = FL_FAR(fl_jedec_ram)() == 0x856014u;
++    flash_ok = fl_jedec_known(FL_FAR(fl_jedec_ram)());
+     lcd_init();
+     lcd_fill(0, 0, 240, 240, C_BLACK);
+     draw_text_box(0, 64, 240, &FONT_S, APP_NAME " USB RESCUE", C_WHITE, 1);
