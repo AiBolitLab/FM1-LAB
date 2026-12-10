@@ -1,0 +1,9 @@
+/output/
+/upstream/
+/firmware/
+/dumps/
+/tools/emulator/
+__pycache__/
+*.pyc
+.env
+*.key
