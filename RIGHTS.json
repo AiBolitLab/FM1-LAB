@@ -1,0 +1,412 @@
+[
+  {
+    "path": ".gitattributes",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "5eb3907c30d0d343b9bea34f22d230a24697ad286b547bc5ac1a8de2cc9c8179"
+  },
+  {
+    "path": ".gitignore",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "31f6eabdf5fa935bcb743f693e093409af5fc8401b80c6d016f2c0bedc5012ce"
+  },
+  {
+    "path": "AGENTS.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "89089d582a5106b0d0d53738f30311dccd26b9c3daac624bbacb6f2f2246b732"
+  },
+  {
+    "path": "docs/archive/BAUDGIRL.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/BAUDGIRL.md",
+    "sha256": "d35067d6d9094840675a428853f0c7e002f434012c39eb309c49feab5e2a86c4",
+    "source_sha256": "7e50d30ae360e8bb3541515c22fb63d0087305509b9fba31346ca9e5512cf3f8"
+  },
+  {
+    "path": "docs/archive/BINARY_ANALYSIS.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/BINARY_ANALYSIS.md",
+    "sha256": "10b1749f755ca3b4d22ed89f6240130b7c2b176e12e3882e11a06126d6672cab",
+    "source_sha256": "f841192736d62575bb94ad578f9b64e8769c90e6794700c3c5afeee4733ffc42"
+  },
+  {
+    "path": "docs/archive/CS1_ADAPTATION.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/CS1_ADAPTATION.md",
+    "sha256": "76c3e35b372d235526130de166a98237e64f6c3efff7070bed2517c12971d08c",
+    "source_sha256": "3e5e1e6ea7f2c44ca42422ef0e5abb8e4d4b510bf2a734a2595f24f785ca147c"
+  },
+  {
+    "path": "docs/archive/EMULATION.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/EMULATION.md",
+    "sha256": "06534ff8efa102550b641faf9bf57e44b2454ccd5caef0a5f3ada247143a0f73",
+    "source_sha256": "9089e08dade3c50f9792482763ef0659b2b3f13bbc0a4647378a07fde27c3060"
+  },
+  {
+    "path": "docs/archive/FINDINGS.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/FINDINGS.md",
+    "sha256": "f7e00034440ec64e795b922c29fbc0dcc737b71aad5801062b91848948ceb07c",
+    "source_sha256": "5165965072c25d48b1417fea6007cf187a5b49dee17e7462928cd9575383573b"
+  },
+  {
+    "path": "docs/archive/FIRMWARE_FORMAT.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/FIRMWARE_FORMAT.md",
+    "sha256": "2cfa9612e2b676e0f8f1ad48f31c295b9fb940f88a23710e36ff0b17ddbc7fa9",
+    "source_sha256": "79a84d808f3ad1b461af0f5c0bdf3280e42cc23297b28c09fa98c8dd6eea4c49"
+  },
+  {
+    "path": "docs/archive/FLASH_DRIVER.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/FLASH_DRIVER.md",
+    "sha256": "e45c760cd4d5b25c45eb4b33a98d8dec68a98148000f9b3356c52fd4b64e6fcb",
+    "source_sha256": "aa4f8db58dd5a254bab498d225099d375e68790a5c9678e664d4ce90fd3d5e14"
+  },
+  {
+    "path": "docs/archive/MEMORY_MAP.md",
+    "license": "GPL-3.0-only",
+    "provenance": "research/MEMORY_MAP.md",
+    "sha256": "b819d08aa5b5fb7fe9cd41e94ab571ce74e663d02066a3ee123b824277c1f980",
+    "source_sha256": "f48592c5b6db551e356efc719666c6f3aee1c2e163eeafd0e4f1ad1553d963b0"
+  },
+  {
+    "path": "docs/COMPATIBILITY.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "d939a32149e7293e8722e9a8c9dca9766bd8012d9e2eb78498e5d15405c33179"
+  },
+  {
+    "path": "docs/CS1-PR.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "994c27ebbf27f8dfb56a66eb48305ec539d109a1ca590275c260a090fea58d4b"
+  },
+  {
+    "path": "docs/EXCLUSIONS.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "6239b11339c2a23693ce0fae5097de080fdf52589fd8e2fc6fd390a7cc543abb"
+  },
+  {
+    "path": "docs/LICENSING.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "d9d9fefae0f500195d285b847a5592c84f2a12e4735b7c09902137312dccc698"
+  },
+  {
+    "path": "docs/MANIFEST-POLICY.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "8d9205ffa893a7fc502ab56e654fa9f73b6336010cc919c701dc8f01380c5d78"
+  },
+  {
+    "path": "docs/METHODOLOGY.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "fdc0b3936b724d8f5f85ecab9d2f89e4702df3f35d66af3d32e0810524457da2"
+  },
+  {
+    "path": "docs/RELEASE.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "96a01a33fc2d021b3cfd995cb2383569c88ff848d9e7f0eb9dd0928cc7a11837"
+  },
+  {
+    "path": "docs/REPRODUCING.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "e2e0a612922ea44b5d5b6bd8aa01d21d9851fcbc0e757fa1b0e3d55169090b85"
+  },
+  {
+    "path": "docs/RESULTS.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "dbce5efe8b99bb1cf7983d8fbcd469c6cb154287055f8802eeddbc2781a08533"
+  },
+  {
+    "path": "evidence/cs1/acceptance.json",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/acceptance.json",
+    "sha256": "a04b17c2e7dcf46c096e7bea3f43767d625a1175345b205e8873cbcafd91afa9",
+    "source_sha256": "677744ae7af3de24e12101b916e17a4a093ca3acc3d71c2a65d56dd8230023af"
+  },
+  {
+    "path": "evidence/cs1/admission-summary.json",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/tests/admission-summary.json",
+    "sha256": "4bb6fa40e4e23d88ef6726a5994f69e6a8e3bcd3d4eda1833c16af8ae145bde1",
+    "source_sha256": "228da8933b3cbd0a803ae5e3e8818d37a914c0b7a112e16e812b1236b66c974a"
+  },
+  {
+    "path": "evidence/cs1/loader-summary.json",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/tests/loader-summary.json",
+    "sha256": "f45e5fbc5ed8c8c02fe989f1dafbaad21679ad3df693111f9b29c1afde4912bc",
+    "source_sha256": "2dd1031d0160bd57a7946e90f12d183c4b85e046d3c3df2dd8e919d9b2323954"
+  },
+  {
+    "path": "evidence/cs1/persistence-summary.json",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/tests/persistence-summary.json",
+    "sha256": "7c4a2ffba8d77f0f25a995b632cc9c4c1c743355cb755f771fa69e9d159a7af7",
+    "source_sha256": "a3cd7f195b3e4e04c39c955f01c34a28c4b000b49af88a5a8e7a64f25db7e1c1"
+  },
+  {
+    "path": "evidence/cs1/provenance.json",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/provenance.json",
+    "sha256": "e26c472baa3cba44665cb5d817e27943b8f178157b2da1d918ff656a3348add6",
+    "source_sha256": "48ba8b7164699e59404fc6aa886e0e713e98ff30c812f9a2d63295453fb93981"
+  },
+  {
+    "path": "evidence/cs1/staging-summary.json",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/tests/staging-summary.json",
+    "sha256": "f0e825c79351ab4ddf29b6e35de948777ca8c2b5f405037057ccbd60ca0ad6bd",
+    "source_sha256": "95e7887635c757e65d18cb89b5430a7e6d82cd9eafbd8c5ca4e50ee04fc720f9"
+  },
+  {
+    "path": "evidence/input-hashes.csv",
+    "license": "GPL-3.0-only",
+    "provenance": "research/inventory.csv",
+    "sha256": "79cf46dc555fd0f368e4f5c4918f552bc95d1c4cac6919b1a05867a00f3a2ec9",
+    "source_sha256": "aabe29ee6b09a63d16db307795857f3c765c7eba076b899d10ace56091a02893"
+  },
+  {
+    "path": "evidence/source-pins.json",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "218dd9b7e286b75adcc5eb3d7f28eaa2a51b71bdef5681283e647d2a33e4a96e"
+  },
+  {
+    "path": "evidence/virtual-summary.json",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "a42d359ea85e6384427a509766cb9cfc6021df6b52bdc018a5b0c1764acd9614"
+  },
+  {
+    "path": "LICENSE",
+    "license": "LicenseRef-GPL-license-text-verbatim",
+    "provenance": "upstream/CS-1/LICENSE",
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "source_sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809"
+  },
+  {
+    "path": "notices/fm1-emu-MIT.txt",
+    "license": "MIT",
+    "provenance": "upstream/fm1-emu/LICENSE",
+    "sha256": "de303af17a9bed9ac5ab105f33ef72b3aa5c658d30132d13609db45f7fc7f257",
+    "source_sha256": "418fbe1030119940abbadff0b5214acc64a8a2ce6c93af7a4fcd7cc3805f7bb4"
+  },
+  {
+    "path": "notices/m-bootloader-MIT.txt",
+    "license": "MIT",
+    "provenance": "upstream/m-bootloader/LICENSE",
+    "sha256": "6657fd9d14b94d7dbecc5a08d17453890a38d57f20916c3812d062073c3b28b5",
+    "source_sha256": "68ca501ceada656dc21aa8c77d1026ad05b98d80f48ed60f95388cfaadf2e3a9"
+  },
+  {
+    "path": "patches/cs1-dual-nor.patch",
+    "license": "GPL-3.0-only",
+    "provenance": "output/cs1-stage4/release/cs1-dual-nor.patch; derivative of twochannels/CS-1 5dce8fadd3aa86cf47a3290289ee1c10b7c102e4; upstream notices retained in fork",
+    "sha256": "e74b9ba40cbfbbc8a5be6e8b28f458ce3b8bdeb178a90491cd2c2d393b938a47",
+    "source_sha256": "e74b9ba40cbfbbc8a5be6e8b28f458ce3b8bdeb178a90491cd2c2d393b938a47"
+  },
+  {
+    "path": "README.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "7f9fc144b38599577fea63ab72f12d7d9ac359a0a5096bb635f18d00454f8b74"
+  },
+  {
+    "path": "README.ru.md",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "1971e35b719230d84a912f6a22c33ac360a75e1dea366d97d039a01ed007f892"
+  },
+  {
+    "path": "tools/check_felucca_predicate.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/check_felucca_predicate.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "f23405d049c5e81d1a6002e64253793fa97d5ebd246edbd8ec1e7b9410e1c36d",
+    "source_sha256": "f23405d049c5e81d1a6002e64253793fa97d5ebd246edbd8ec1e7b9410e1c36d"
+  },
+  {
+    "path": "tools/classify_legacy.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/classify_legacy.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "3fb0af57ba854cad35a1cd6f24414d2f3823cc9a4a5a11dbaa861869f9203176",
+    "source_sha256": "3fb0af57ba854cad35a1cd6f24414d2f3823cc9a4a5a11dbaa861869f9203176"
+  },
+  {
+    "path": "tools/collect_evidence.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/collect_evidence.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "7d0ef84bc4ab7068248db9bcb48bd14ebeb191d21328d9c4775b1ae526fe02c0",
+    "source_sha256": "558213d9a5e85c48c681072d13015e54582a1361fab3908a1051c88ab55b3972"
+  },
+  {
+    "path": "tools/cs1_build.sh",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_build.sh; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "ff171e9ecd9c9daa7297b669d617b2b7832cc9f95d3ef650d77dadbeb8d75846",
+    "source_sha256": "e54a3660cfa12b1231f993962991ccb7fdab245cc4a0210d42d27838d7a9ddbb"
+  },
+  {
+    "path": "tools/cs1_deps.sh",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_deps.sh; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "020bd5ea60e614c934ed84da5214f42e0499f32bc5ab0e2dfe2ee6161c80c523",
+    "source_sha256": "8b97bff10b203998973d41c3aefceb2bfa068f667130e931148e06facba44cb4"
+  },
+  {
+    "path": "tools/cs1_loader_build.sh",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_loader_build.sh; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "bc6ac940681f8e68233dc63bb4c0e142439665361524c9918094f2f0bd9a9d65",
+    "source_sha256": "c92849fd751d414a5f687e8572ae50c49c92539786723ee810b3449d0149addf"
+  },
+  {
+    "path": "tools/cs1_loader_probe.c",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_loader_probe.c; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "f6fb964d0c8b2c4f33e93aa39357612cbf16e6ec732c847d55d2d9d52d3867e4",
+    "source_sha256": "f6fb964d0c8b2c4f33e93aa39357612cbf16e6ec732c847d55d2d9d52d3867e4"
+  },
+  {
+    "path": "tools/cs1_loader_probe.ld",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_loader_probe.ld; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "4bff819b573e674aa876db81344063e69aac0e7a03e7919d1aa9b12d41c48c24",
+    "source_sha256": "4bff819b573e674aa876db81344063e69aac0e7a03e7919d1aa9b12d41c48c24"
+  },
+  {
+    "path": "tools/cs1_loader_probe.S",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_loader_probe.S; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "a472dc45c7f94b0b741eb1ab777c528303bc9172cc320928fe21cb2998b96907",
+    "source_sha256": "a472dc45c7f94b0b741eb1ab777c528303bc9172cc320928fe21cb2998b96907"
+  },
+  {
+    "path": "tools/cs1_policy_build.sh",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_policy_build.sh; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "993d9c5e1e451e548a23f30569ee7b531ec317b11c7e6021a168d324dc907aa2",
+    "source_sha256": "1bbd8095400849743a7e2d3093c7b749527f1f84a13685bdcbe2827e0f7b460a"
+  },
+  {
+    "path": "tools/cs1_policy_probe.c",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_policy_probe.c; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "50b2cb337b47446b4fe7c44ac8d61cbcb2d4b3ab7db6a98e4a8df2956b5209d3",
+    "source_sha256": "50b2cb337b47446b4fe7c44ac8d61cbcb2d4b3ab7db6a98e4a8df2956b5209d3"
+  },
+  {
+    "path": "tools/cs1_policy_probe.ld",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_policy_probe.ld; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "77238f00fd0faa647d153ad85a97f0dff828b389c785595ab28e5898db7d7ef0",
+    "source_sha256": "77238f00fd0faa647d153ad85a97f0dff828b389c785595ab28e5898db7d7ef0"
+  },
+  {
+    "path": "tools/cs1_prepare.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_prepare.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "944a0c816b8e47b61352247115511bb5d7f7fe395d64470e6a423f8879aaf334",
+    "source_sha256": "944a0c816b8e47b61352247115511bb5d7f7fe395d64470e6a423f8879aaf334"
+  },
+  {
+    "path": "tools/cs1_reproduce.ps1",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_reproduce.ps1; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "a3b8adb81c5e31c1a7075f7078e7b195b6061b0472a39890c2604ea32205860d",
+    "source_sha256": "d638712b80067721483e06341ebb6efdb00c37989c0a3c85e841d612d7fac362"
+  },
+  {
+    "path": "tools/cs1_virtual_suite.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/cs1_virtual_suite.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "465cf3ac8ee887d99482bddf019c8eaee7dc516e14a91066f24d3948fcf9f855",
+    "source_sha256": "465cf3ac8ee887d99482bddf019c8eaee7dc516e14a91066f24d3948fcf9f855"
+  },
+  {
+    "path": "tools/inspect_cs1_gates.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/inspect_cs1_gates.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "7e9b1b29bce3d0cfa796a724743acbd49387725878a39eb71cf1f4ca78e92fa6",
+    "source_sha256": "7e9b1b29bce3d0cfa796a724743acbd49387725878a39eb71cf1f4ca78e92fa6"
+  },
+  {
+    "path": "tools/inspect_fwsc.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/inspect_fwsc.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "f7c6f976596ac2ad86386c7cf8e92659e7b53297de8e8330622a3455710aa56e",
+    "source_sha256": "f7c6f976596ac2ad86386c7cf8e92659e7b53297de8e8330622a3455710aa56e"
+  },
+  {
+    "path": "tools/lcd_audit.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/lcd_audit.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "d26f01c0acce1da9a67777b803ceef93d886e0f21c1d2b76618203e4d19d676f",
+    "source_sha256": "d26f01c0acce1da9a67777b803ceef93d886e0f21c1d2b76618203e4d19d676f"
+  },
+  {
+    "path": "tools/pi32_lab.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/pi32_lab.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "401fa7e396abc4e1168ebd365a2e9961f747e8dea4aeb0ef0cabb69d3b8719c7",
+    "source_sha256": "401fa7e396abc4e1168ebd365a2e9961f747e8dea4aeb0ef0cabb69d3b8719c7"
+  },
+  {
+    "path": "tools/reproduce_virtual_suite.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/reproduce_virtual_suite.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "0aee2efc01c766ae255c11c3a0f7af89db2fe3a8f380a271a71cf8515bb133cd",
+    "source_sha256": "0aee2efc01c766ae255c11c3a0f7af89db2fe3a8f380a271a71cf8515bb133cd"
+  },
+  {
+    "path": "tools/scan_constants.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/scan_constants.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "21c6465debc3c7865affdf36531df7103d39a4445e47b3c195188a89422b9138",
+    "source_sha256": "21c6465debc3c7865affdf36531df7103d39a4445e47b3c195188a89422b9138"
+  },
+  {
+    "path": "tools/sdk_symbols.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/sdk_symbols.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "2928bc94650f29474d0592650c21558f836679b29446c20f66233a4838ca68c1",
+    "source_sha256": "2928bc94650f29474d0592650c21558f836679b29446c20f66233a4838ca68c1"
+  },
+  {
+    "path": "tools/summarize_virtual.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/summarize_virtual.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "ce4762d3c06bb6d81a16fec017459f9bcfa3177c33c457f59cf04ad73e6f7efa",
+    "source_sha256": "fda6c08bd57a81f880f13b4daefe813b407596ea1a463a4bc5935d299e4f6252"
+  },
+  {
+    "path": "tools/verify_publication.py",
+    "license": "GPL-3.0-only",
+    "provenance": "New publication documentation/metadata by AiBolitLab, prepared with Codex assistance",
+    "sha256": "f110b3a7afe953ba91efdf7278fd3f1f16ebbac6010559aa6092a4b7289daff6"
+  },
+  {
+    "path": "tools/virtual_tests.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/virtual_tests.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "6a579e62284d0eb2d46c5f191b5bdf888d6af176aac1127747fa1e6fce8fc8b5",
+    "source_sha256": "6a579e62284d0eb2d46c5f191b5bdf888d6af176aac1127747fa1e6fce8fc8b5"
+  },
+  {
+    "path": "tools/virtual_usb.py",
+    "license": "GPL-3.0-only",
+    "provenance": "tools/virtual_usb.py; existing local laboratory code, publication copy only; not an upstream authorship claim",
+    "sha256": "f9da7d8daf34057bbefe28ffd4749cfb358e64b6c235c4bca7e85eaa6f050229",
+    "source_sha256": "f9da7d8daf34057bbefe28ffd4749cfb358e64b6c235c4bca7e85eaa6f050229"
+  }
+]

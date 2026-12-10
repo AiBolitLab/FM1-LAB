@@ -17,7 +17,7 @@ def main():
                     b=t.extractfile(m).read(); dest=excerpts/(path.name.replace('-source.tar.gz','')+'__'+m.name.replace('/','_'))
                     dest.write_bytes(b); source.append(dict(archive=path.name,member=m.name,sha256=sha(b),output=str(dest.relative_to(ROOT))))
     integrity=[]
-    for row in csv.DictReader((ROOT/'research/inventory.csv').open(encoding='utf-8-sig')):
+    for row in csv.DictReader((ROOT/'evidence/input-hashes.csv').open(encoding='utf-8-sig')):
         p=ROOT/'firmware'/Path(row['File']).name; b=p.read_bytes()
         integrity.append(dict(file=p.name,size=len(b),sha256=sha(b),matches_inventory=sha(b).upper()==row['SHA256'].upper() and len(b)==int(row['Bytes'])))
     assert len(integrity)==13 and all(x['matches_inventory'] for x in integrity)

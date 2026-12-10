@@ -12,7 +12,7 @@ def main():
   p=ROOT/'tools/emulator'/name;summary['runner'][name]=dict(sha256=sha(p.read_bytes()),version=subprocess.check_output([str(p),'--version'],text=True).strip())
  for p in (ROOT/'upstream').iterdir():
   if (p/'.git').exists():summary['repositories'][p.name]=subprocess.check_output(['git','-C',str(p),'rev-parse','HEAD'],text=True).strip()
- for row in csv.DictReader((ROOT/'research/inventory.csv').open(encoding='utf-8-sig')):
+ for row in csv.DictReader((ROOT/'evidence/input-hashes.csv').open(encoding='utf-8-sig')):
   p=ROOT/'firmware'/Path(row['File']).name;b=p.read_bytes();ok=sha(b).upper()==row['SHA256'].upper() and len(b)==int(row['Bytes']);assert ok
   summary['integrity'].append(dict(file=p.name,sha256=sha(b),matches_inventory=ok))
  for name in CASES:
